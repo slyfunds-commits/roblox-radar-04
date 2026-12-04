@@ -126,6 +126,7 @@ def game_features(g, med_est, med_all):
     fav = float(g.get("favorites", 0) or 0)
     sess = float(g.get("avg_session_min", 0) or 0)
     age = float(g.get("days_since_release", 1) or 1)
+    # L3: the most recent day's despiked visits.
     last = d[-1] if n else 0.0
     nz = [v for v in d if v > 0]
     first3 = _first3_nonzero(d)
